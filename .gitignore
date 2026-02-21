@@ -1,0 +1,17 @@
+# Тестирование и ключи
+.env
+result.json
+call_analysis_result.json
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Кэширование IDE и редакторов
+.vscode/
+
+# Виртуальные окружения
+venv/
+env/
+.venv/
